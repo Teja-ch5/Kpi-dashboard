@@ -1,0 +1,11 @@
+industry,entity_name,metric1_name,metric1_value,metric2_name,metric2_value,metric3_name,metric3_value,metric4_name,metric4_value,status
+Real Estate,Maple Creek Apartments,Occupancy Rate,86%,Monthly Revenue,$79550,Maintenance Requests,8,Vacant Days,45,active
+Real Estate,Riverside Lofts,Occupancy Rate,100%,Monthly Revenue,$66000,Maintenance Requests,2,Vacant Days,0,active
+E-Commerce,TechStore Online,Conversion Rate,3.2%,Monthly Revenue,$124500,Cart Abandonment,68%,Returns,4.1%,active
+E-Commerce,Fashion Hub,Conversion Rate,1.8%,Monthly Revenue,$87200,Cart Abandonment,74%,Returns,8.3%,active
+Healthcare,City Medical Clinic,Patient Satisfaction,87%,Monthly Revenue,$98000,No-Show Rate,12%,Avg Wait Time,24 mins,active
+Healthcare,Westside Health Center,Patient Satisfaction,72%,Monthly Revenue,$76000,No-Show Rate,22%,Avg Wait Time,41 mins,active
+Manufacturing,AutoParts Factory,Production Efficiency,91%,Monthly Output,12400 units,Defect Rate,1.2%,Downtime Hours,8,active
+Manufacturing,Steel Works Plant,Production Efficiency,74%,Monthly Output,8900 units,Defect Rate,4.7%,Downtime Hours,31,active
+Restaurant,Burger Palace,Customer Rating,4.6,Monthly Revenue,$52000,Food Waste,8%,Table Turnover,4.2x,active
+Restaurant,Pizza Corner,Customer Rating,3.8,Monthly Revenue,$31000,Food Waste,18%,Table Turnover,2.1x,active
