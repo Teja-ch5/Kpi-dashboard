@@ -9,11 +9,11 @@ An AI-powered business intelligence dashboard that analyzes operational KPIs acr
 - Builds a clean interactive HTML dashboard viewable in any browser
 
 ## Industries Supported
-- 🏠 Real Estate (occupancy, revenue, maintenance, vacancies)
-- 🛒 E-Commerce (conversion rate, revenue, cart abandonment, returns)
-- 🏥 Healthcare (patient satisfaction, revenue, no-show rate, wait time)
-- 🏭 Manufacturing (production efficiency, output, defect rate, downtime)
-- 🍕 Restaurant (customer rating, revenue, food waste, table turnover)
+-  Real Estate (occupancy, revenue, maintenance, vacancies)
+-  E-Commerce (conversion rate, revenue, cart abandonment, returns)
+-  Healthcare (patient satisfaction, revenue, no-show rate, wait time)
+-  Manufacturing (production efficiency, output, defect rate, downtime)
+-  Restaurant (customer rating, revenue, food waste, table turnover)
 
 ## Tech Stack
 - Python
